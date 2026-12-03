@@ -1,0 +1,13 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://db.example:5432/app
+    username: app
+    password: ${db_password}
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      show-details: when-authorized

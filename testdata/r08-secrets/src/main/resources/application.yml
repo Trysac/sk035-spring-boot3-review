@@ -1,0 +1,19 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://db.example:5432/app
+    username: app
+    password: Sup3rSecretPw
+  security:
+    oauth2:
+      client:
+        registration:
+          main:
+            client-secret: abcd1234efgh5678
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "*"
+  endpoint:
+    health:
+      show-details: always

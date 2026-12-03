@@ -1,6 +1,6 @@
 ---
 name: spring-boot3-review
-description: "Review Spring Boot 3 backends: @Transactional pitfalls, JPA N+1, Spring Security config, application properties, auth, idempotency and request limits. Use on Spring controllers, services, entities."
+description: "Review Spring Boot 3 backends: @Transactional pitfalls, JPA N+1, Spring Security config, application properties, auth, idempotency and request limits. Use when reviewing Spring controllers, services or entities."
 ---
 
 # Spring Boot 3 review

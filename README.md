@@ -9,12 +9,15 @@ Includes an agent skill (`skill/spring-boot3-review`) that works without compili
 
 ## Install
 
-Java 21 or newer, no dependencies.
+Java 21 or newer, no runtime dependencies.
 
 ```sh
 javac -d out src/main/java/sb3review/*.java
 java -cp out sb3review.Main --version
 ```
+
+Development: `java scripts/Check.java` runs the full quality gate (needs Maven 3.9); see
+[AGENTS.md](AGENTS.md).
 
 Skill only: copy `skill/spring-boot3-review` into your agent skills folder and run `sh scripts/scan.sh path`.
 

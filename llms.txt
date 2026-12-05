@@ -1,0 +1,12 @@
+# spring-boot3-review
+
+> Static review of Spring Boot 3 backends: transaction pitfalls, JPA N+1, Spring Security gaps, missing idempotency and input limits, and secrets in configuration. Java and Kotlin; deterministic and offline.
+
+## Docs
+
+- [README](README.md): install and usage
+- [Usage](docs/usage.md): command line, exit codes and JSON schema
+- [Rules](docs/rules.md): SK035-R01 to R08
+- [Architecture](docs/ARCHITECTURE.md)
+- [Testing](docs/TESTING.md)
+- [Agent instructions](AGENTS.md)

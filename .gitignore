@@ -1,4 +1,23 @@
+# Build output
+/target/
+
+# Coverage and property-test samples
+jacoco.exec
+.jqwik-database
+
+# IDE
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# Local environment
+.env
+.env.*
+!.env.example
+
+# Legacy javac build (scripts/check.sh)
 /build/
 /out/
 *.class
-*.jar

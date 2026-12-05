@@ -1,0 +1,1 @@
+{"lang": "java", "package": "io.github.trysac:spring-boot3-review", "commands": {"install": [["mvn", "--batch-mode", "--no-transfer-progress", "--quiet", "dependency:go-offline"]], "check": [["java", "scripts/Check.java"]]}}

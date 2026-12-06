@@ -1,6 +1,8 @@
 ---
 name: spring-boot3-review
 description: "Review Spring Boot 3 backends: @Transactional pitfalls, JPA N+1, Spring Security config, application properties, auth, idempotency and request limits. Use when reviewing Spring controllers, services or entities."
+metadata:
+  version: "1.0.0"
 ---
 
 # Spring Boot 3 review
@@ -13,6 +15,14 @@ Never run the application, never connect to a database, never print a secret in 
 - "Review this Spring controller or service."
 - Code with `@Transactional`, `@Entity`, `@OneToMany` or a `SecurityFilterChain`.
 - Slow queries caused by lazy loading, or a review of `application.yml`.
+
+## When NOT to use
+
+- Migrating from Spring Boot 2: use spring-boot-2to3-migration.
+- OAuth2 or OIDC flows in depth (PKCE, token validation): use oauth-oidc-review.
+- Outbox, consumers and Kafka offsets: use outbox-idempotency.
+- Slow queries confirmed by a plan: use postgres-explain-review or mysql-explain-tuning on the exported EXPLAIN.
+- Kotlin coroutine code in Spring: use kotlin-server.
 
 ## Flow
 
